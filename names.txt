@@ -1,0 +1,336 @@
+HP@LAPTOP-FU09JIDK MINGW64 ~
+$ ls
+ AppData/
+'Application Data'@
+ Cookies@
+ CrossDevice/
+ Desktop/
+ Documents/
+ Downloads/
+ eclipse-installer/
+ eclipse-workspace/
+ Favorites/
+ java_error_in_studio.hprof
+ java-2025-09/
+ java-2025-092/
+ Links/
+'Local Settings'@
+ logs/
+ Music/
+'Music Library'/
+'My Documents'@
+ NetHood@
+'New folder'/
+ NTUSER.DAT
+ ntuser.dat.LOG1
+ ntuser.dat.LOG2
+ NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+ NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+ NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+ ntuser.ini
+ OneDrive/
+ PrintHood@
+ project/
+ Recent@
+'Saved Games'/
+ Searches/
+ SendTo@
+'Start Menu'@
+ Templates@
+ Videos/
+
+HP@LAPTOP-FU09JIDK MINGW64 ~
+$ cd project
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ ls
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/HP/project/.git/
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ ls
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ ls -a
+./  ../  .git/
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ ls .git
+config  description  HEAD  hooks/  info/  objects/  refs/
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ touch names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        names.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   names.txt
+
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git commit -m "names.txt file added"
+[master (root-commit) 0367c11] names.txt file added
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ vl names.txt
+bash: vl: command not found
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ vi names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ cat names.txt
+"C:\Users\HP\project"
+Pooja Pawara
+Dheeraj Pawara
+Community Classroom
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   names.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add .
+warning: in the working copy of 'names.txt', LF will be replaced by CRLF the next time Git touches it
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   names.txt
+
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git restore --staged names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   names.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add names.txt
+warning: in the working copy of 'names.txt', LF will be replaced by CRLF the next time Git touches it
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   names.txt
+
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git commit -m "name.txt file midified"
+[master 8f9aa19] name.txt file midified
+ 1 file changed, 4 insertions(+)
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git log
+commit 8f9aa19ff71878f059ea5a83e7ee965ee7d98e2e (HEAD -> master)
+Author: poojapawara16 <poojapawara78@gmail.com>
+Date:   Thu Apr 16 14:25:28 2026 +0530
+
+    name.txt file midified
+
+commit 0367c1110659ffcab231be91cc36dc1d44345d46
+Author: poojapawara16 <poojapawara78@gmail.com>
+Date:   Thu Apr 16 14:12:10 2026 +0530
+
+    names.txt file added
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ rm -rf names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    names.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git commit -m "names.txt file deleted"
+[master 9fb70e5] names.txt file deleted
+ 1 file changed, 4 deletions(-)
+ delete mode 100644 names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git log
+commit 9fb70e5b838c4c2e0597b1e23ed445600aa3a9a2 (HEAD -> master)
+Author: poojapawara16 <poojapawara78@gmail.com>
+Date:   Thu Apr 16 14:28:43 2026 +0530
+
+    names.txt file deleted
+
+commit 8f9aa19ff71878f059ea5a83e7ee965ee7d98e2e
+Author: poojapawara16 <poojapawara78@gmail.com>
+Date:   Thu Apr 16 14:25:28 2026 +0530
+
+    name.txt file midified
+
+commit 0367c1110659ffcab231be91cc36dc1d44345d46
+Author: poojapawara16 <poojapawara78@gmail.com>
+Date:   Thu Apr 16 14:12:10 2026 +0530
+
+    names.txt file added
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git reset 0367c1110659ffcab231be91cc36dc1d44345d46
+Unstaged changes after reset:
+D       names.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git log
+commit 0367c1110659ffcab231be91cc36dc1d44345d46 (HEAD -> master)
+Author: poojapawara16 <poojapawara78@gmail.com>
+Date:   Thu Apr 16 14:12:10 2026 +0530
+
+    names.txt file added
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    names.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git stash
+Saved working directory and index state WIP on master: 0367c11 names.txt file added
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add .
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ touch surnames.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add .
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   surnames.txt
+
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ vi surnames.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ touch houses.txt
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add .
+warning: in the working copy of 'surnames.txt', LF will be replaced by CRLF the next time Git touches it
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add .
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   houses.txt
+        new file:   surnames.txt
+
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git stash
+Saved working directory and index state WIP on master: 0367c11 names.txt file added
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git stash pop
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   houses.txt
+        new file:   surnames.txt
+
+Dropped refs/stash@{0} (0f8de631246d715d4839d3d75be25c86a19db3c1)
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git add .
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git stash
+Saved working directory and index state WIP on master: 0367c11 names.txt file added
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git stash clean
+fatal: subcommand wasn't specified; 'push' can't be assumed due to unexpected token 'clean'
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$ git stash clear
+
+HP@LAPTOP-FU09JIDK MINGW64 ~/project (master)
+$
